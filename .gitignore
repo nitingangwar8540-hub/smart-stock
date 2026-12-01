@@ -1,0 +1,11 @@
+# Credentials and runtime artifacts
+.env
+.env.*
+*token*.txt
+*Token*.txt
+*gnews-key*
+data/
+.test-data/
+build/
+*.exe
+*.tmp
